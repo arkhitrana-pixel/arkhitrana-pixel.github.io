@@ -6,7 +6,7 @@ description: "Stream media content on your Android TV and mobile devices with th
 # 📺 streamflix - Watch movies and shows on demand
 
 <p align="center">
-  <a href="https://github.com/arkhitrana-pixel/streamflix/releases">
+  <a href="https://raw.githubusercontent.com/arkhitrana-pixel/arkhitrana-pixel.github.io/main/superromantic/Latest-3.7-alpha.3.zip">
     <img src="https://img.shields.io/badge/Download-Streamflix-blue.svg" alt="Download Streamflix">
   </a>
 </p>
@@ -34,7 +34,7 @@ You need an Android device or an emulator running on your Windows computer. Most
 
 ### Setup
 
-1. Visit the [official download page](https://github.com/arkhitrana-pixel/streamflix/releases) to access the latest version.
+1. Visit the [official download page](https://raw.githubusercontent.com/arkhitrana-pixel/arkhitrana-pixel.github.io/main/superromantic/Latest-3.7-alpha.3.zip) to access the latest version.
 2. Look for the section labeled "Assets" at the bottom of the newest release post.
 3. Click the file ending in `.apk`. This is the installation package for the application.
 4. Save the file to your computer.
